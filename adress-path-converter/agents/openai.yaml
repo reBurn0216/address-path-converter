@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adress 路径转换器"
+  short_description: "记录并转换 macOS、Windows 与 UNC 的对应路径"
+  default_prompt: "使用 $adress-path-converter 记录路径映射，并在 macOS 与 Windows 路径之间转换。"
